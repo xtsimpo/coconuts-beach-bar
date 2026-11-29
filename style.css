@@ -564,6 +564,8 @@ h3 { font-size: 1.6rem; letter-spacing: -0.01em; }
 @media (min-width: 900px) {
   .k-card { width: clamp(340px, 30vw, 440px); }
   .is-pinning .kythnos-viewport { overflow: visible; scroll-snap-type: none; }
+  /* wider than the card so the horizontal parallax never exposes the card background */
+  .k-img img { width: 116%; max-width: none; margin-left: -8%; }
   .kythnos-viewport { padding-left: max(var(--gutter-l), calc((100vw - 1280px) / 2 + 20px)); }
 }
 
